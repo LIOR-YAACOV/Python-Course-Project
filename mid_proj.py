@@ -91,7 +91,7 @@ while True:
     try:
         printMenu()
         try:
-            option = input("Please enter your choice: ")
+            option = input("Please enter your choice - a number between 1 and 9: ")
             option = mustBeNumberCheck("Option", option)
             option = Option(option)
         except (ValueError, InvalidInput):
